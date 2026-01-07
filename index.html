@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Welcome to my simple calculator page!</h2>
+    <h3>Where I display results using document.write and innerHTML.</h3>
+
+    <p id="innerHTML"></p>
+    <p id="numbers"></p> 
+    <p id="result1"></p> 
+    <p id="result2"></p>
+    <p id="result3"></p>
+
+        <script> 
+            alert("Enter two numbers and we shall find the sum, difference, and product!")
+            let num1 = Number(prompt("Enter the first number:")); 
+            let num2 = Number(prompt("Enter the second number:")); 
+         
+            let sum = num1 + num2;
+            let difference = num1 - num2;
+            let product = num1 * num2;
+
+            document.write("<br>" + "Document.write: " + "<br>" + "<br>")
+            document.write("Numbers: " + num1 + " and " + num2 + "<br>" + "<br>");
+            document.write("Sum: " + sum + "<br>" + "<br>");
+            document.write("Difference: " + difference + "<br>" + "<br>")
+            document.write("Product: " + product + "<br>" + "<br>") 
+
+
+            document.getElementById("innerHTML").innerHTML = "InnerHTML: " + "<br>";
+            document.getElementById("numbers").innerHTML = "Numbers: " + num1 + " and " + num2 + "<br>"; 
+            document.getElementById("result1").innerHTML = "Sum: " + sum + "<br>"; 
+            document.getElementById("result2").innerHTML = "Difference: " + difference + "<br>";
+            document.getElementById("result3").innerHTML = "Product: " + product + "<br>";
+        </script> 
+</body>
+</html>
